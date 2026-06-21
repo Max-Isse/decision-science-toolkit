@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: decision-science-toolkit
+Version: 0.1.0
+Summary: Production-grade predictive and inferential models for business decision-making.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: pandas>=2.1.0
+Requires-Dist: scikit-learn>=1.3.0
+Requires-Dist: xgboost>=2.0.0
+Requires-Dist: econml>=0.15.0
+Requires-Dist: causalinference>=0.1.3
+Requires-Dist: shap>=0.43.0
+Requires-Dist: streamlit>=1.28.0
+Requires-Dist: plotly>=5.18.0
+Requires-Dist: matplotlib>=3.8.0
+Requires-Dist: seaborn>=0.13.0
+Requires-Dist: lifelines>=0.28.0
+Requires-Dist: prophet>=1.1.4
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4.0; extra == "dev"
+Requires-Dist: ruff>=0.1.0; extra == "dev"
+Requires-Dist: mypy>=1.5.0; extra == "dev"
+Requires-Dist: pre-commit>=3.4.0; extra == "dev"
+Requires-Dist: scikit-survival>=0.22.0; extra == "dev"

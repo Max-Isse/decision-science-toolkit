@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decision-science-toolkit"
+version = "0.1.0"
+description = "Production-grade predictive and inferential models for business decision-making."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26.0",
+    "pandas>=2.1.0",
+    "scikit-learn>=1.3.0",
+    "xgboost>=2.0.0",
+    "econml>=0.15.0",      # Microsoft's library for causal inference/uplift
+    "causalinference>=0.1.3",
+    "shap>=0.43.0",
+    "streamlit>=1.28.0",
+    "plotly>=5.18.0",
+    "matplotlib>=3.8.0",
+    "seaborn>=0.13.0",
+    "lifelines>=0.28.0",   # For Stage 2 Survival Analysis
+    "prophet>=1.1.4",      # For Stage 3 Forecasting
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "ruff>=0.1.0",
+    "mypy>=1.5.0",
+    "pre-commit>=3.4.0",
+    "scikit-survival>=0.22.0", # Added to fix your missing 'sksurv' module error
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "C90"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
