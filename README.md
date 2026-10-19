@@ -39,5 +39,5 @@ This repository contains three end-to-end decision engines, complete with synthe
 
 1. **Clone the repo:**
    ```bash
-   git clone https://github.com/<your-username>/decision-science-toolkit.git
+   git clone https://github.com/Max-Isse/decision-science-toolkit.git
    cd decision-science-toolkit
